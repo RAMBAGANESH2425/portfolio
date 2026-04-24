@@ -5,7 +5,6 @@ body {
     color: white;
 }
 
-/* Navbar */
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -19,6 +18,7 @@ body {
     margin-left: 20px;
     text-decoration: none;
     font-size: 14px;
+    transition: 0.3s;
 }
 
 .navbar a:hover {
@@ -27,9 +27,9 @@ body {
 
 .logo {
     color: #facc15;
+    font-weight: bold;
 }
 
-/* Hero Section */
 .hero {
     display: flex;
     justify-content: space-between;
@@ -59,7 +59,6 @@ body {
     line-height: 1.6;
 }
 
-/* Buttons */
 .buttons {
     margin-top: 20px;
 }
@@ -81,7 +80,6 @@ body {
     transform: scale(1.05);
 }
 
-/* Image */
 .hero-img {
     display: flex;
     justify-content: center;
@@ -102,7 +100,6 @@ body {
     box-shadow: 0 0 30px rgba(250, 204, 21, 0.7);
 }
 
-/* Sections */
 section {
     margin: 20px auto;
     padding: 25px;
@@ -117,13 +114,11 @@ section:hover {
     box-shadow: 0 0 20px rgba(250, 204, 21, 0.15);
 }
 
-/* Headings */
 h2 {
     color: #facc15;
     margin-bottom: 10px;
 }
 
-/* Lists */
 ul {
     padding-left: 20px;
 }
@@ -132,7 +127,6 @@ li {
     margin-bottom: 5px;
 }
 
-/* Cards (Projects + Services) */
 .project-container {
     display: flex;
     gap: 15px;
@@ -154,7 +148,6 @@ li {
     box-shadow: 0 0 15px rgba(250, 204, 21, 0.4);
 }
 
-/* Footer */
 footer {
     text-align: center;
     padding: 20px;
@@ -162,7 +155,6 @@ footer {
     font-size: 14px;
 }
 
-/* Responsive */
 @media (max-width: 768px) {
     .hero {
         flex-direction: column;
